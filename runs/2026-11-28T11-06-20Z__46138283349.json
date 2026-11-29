@@ -1,0 +1,15 @@
+{
+  "run_id": 46138283349,
+  "started_at": "2026-11-28T11:06:20Z",
+  "event": "schedule",
+  "head_sha": "6d4f5750618f4fb81b4874434aa109cf1f376f19",
+  "html_url": "https://github.com/sgl-project/sglang/actions/runs/46138283349",
+  "display_title": "Scheduled Full Run",
+  "jobs": [],
+  "last_scraped_at": "2026-11-29T00:42:50Z",
+  "time_stats": {
+    "total_wall_seconds": 0,
+    "per_stage": {},
+    "per_runner": {}
+  }
+}
