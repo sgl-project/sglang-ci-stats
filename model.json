@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "fit_window_start": "2026-11-23T00:00:00Z",
+  "fit_window_start": "2026-11-24T00:00:00Z",
   "fit_window_days": 7,
-  "n_runs": 16,
+  "n_runs": 14,
   "resets": {
     "base-a-test-cpu": "2026-10-31T11:00:00Z"
   },
