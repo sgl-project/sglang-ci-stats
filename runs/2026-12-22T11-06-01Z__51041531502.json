@@ -1,0 +1,4579 @@
+{
+  "run_id": 51041531502,
+  "started_at": "2026-12-22T11:06:01Z",
+  "event": "schedule",
+  "head_sha": "bed7194cd1e4b8c4be9f5e6b9bb005459f645af1",
+  "html_url": "https://github.com/sgl-project/sglang/actions/runs/51041531502",
+  "display_title": "Scheduled Full Run",
+  "jobs": [
+    {
+      "job_id": 157591219351,
+      "name": "call-multimodal-gen-tests / multimodal-gen-unit-test-b300 / diffusion-sm103-1-gpu-b300 (0)",
+      "suite": "multimodal-gen-unit-test-b300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:06:55Z",
+      "completed_at": "2026-12-22T11:09:26Z",
+      "labels": [
+        "8-gpu-b300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_nvfp4_scaled_mm.py",
+          "elapsed": 23
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_model_fast_paths_sm103.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qwen_output_bias_absorption.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_strided_qknorm_rope.py",
+          "elapsed": 20
+        }
+      ]
+    },
+    {
+      "job_id": 157591219355,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-1-5090 / diffusion-1-gpu-5090 (0)",
+      "suite": "multimodal-gen-test-1-5090",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:21:37Z",
+      "completed_at": "2026-12-22T11:32:00Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu_5090.py",
+          "elapsed": 496
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_sm120_bf16_linear_dispatch.py",
+          "elapsed": 31
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_modelopt_fp8_scaled_mm.py",
+          "elapsed": 12
+        }
+      ]
+    },
+    {
+      "job_id": 157591219395,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-4-gpu-b200 / diffusion-4-gpu-b200 (0)",
+      "suite": "multimodal-gen-test-4-gpu-b200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:06:55Z",
+      "completed_at": "2026-12-22T11:14:22Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu_b200.py",
+          "elapsed": 213
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_sana_wm_spatial_glu_dispatch.py",
+          "elapsed": 11
+        }
+      ]
+    },
+    {
+      "job_id": 157591219495,
+      "name": "call-multimodal-gen-tests / multimodal-gen-unit-test / diffusion-unit-1-gpu-h100 (0)",
+      "suite": "multimodal-gen-unit-test",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:11:35Z",
+      "completed_at": "2026-12-22T11:44:56Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/unit/multimodal_gen/test_sana_wm_rmsnorm.py",
+          "elapsed": 24
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_minimax_h3_step_contract.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_image_preprocessing.py",
+          "elapsed": 22
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_hunyuan3d_gpu_grid.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_parallel_safetensors_reader.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_xpu_norm_fusions.py",
+          "elapsed": 32
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_unit.py",
+          "elapsed": 1758
+        }
+      ]
+    },
+    {
+      "job_id": 157591307384,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-h200 / extra-b-test-8-gpu-h200 (0)",
+      "suite": "extra-b-test-8-gpu-h200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:33:29Z",
+      "labels": [
+        "8-gpu-h200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_dsv41.py",
+          "elapsed": 420
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_dsv4.py",
+          "elapsed": 150
+        },
+        {
+          "file": "test/registered/ep/test_tbo_shared_experts_fusion.py",
+          "elapsed": 289
+        },
+        {
+          "file": "test/registered/e2e/models/test_glm53_flash_h200_low_latency.py",
+          "elapsed": 349
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_decode_radix_cache_swa.py",
+          "elapsed": 129
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_beam_all_reduce.py",
+          "elapsed": 59
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_dcp_collectives.py",
+          "elapsed": 40
+        },
+        {
+          "file": "test/registered/dcp/test_reduce_scatter_along_dim.py",
+          "elapsed": 41
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_symm_mem_all_gather.py",
+          "elapsed": 33
+        }
+      ]
+    },
+    {
+      "job_id": 157591307488,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-h200 / extra-b-test-8-gpu-h200 (1)",
+      "suite": "extra-b-test-8-gpu-h200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:44:24Z",
+      "labels": [
+        "8-gpu-h200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_glm53_cp_moe_fp8_transport.py",
+          "elapsed": 582
+        },
+        {
+          "file": "test/registered/ep/test_nixl_ep.py",
+          "elapsed": 433
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_glm52.py",
+          "elapsed": 406
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_glm52.py",
+          "elapsed": 290
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_hisparse.py",
+          "elapsed": 214
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_gemma4_ar_fusion.py",
+          "elapsed": 95
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_custom_all_reduce.py",
+          "elapsed": 52
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_ar_fusion.py",
+          "elapsed": 60
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dcp_push_combine.py",
+          "elapsed": 29
+        }
+      ]
+    },
+    {
+      "job_id": 157591307498,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-h200 / extra-b-test-8-gpu-h200 (2)",
+      "suite": "extra-b-test-8-gpu-h200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:47:38Z",
+      "labels": [
+        "8-gpu-h200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v4_flash_fp4_h200.py",
+          "elapsed": 546
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_hybrid_attention.py",
+          "elapsed": 576
+        },
+        {
+          "file": "test/registered/ep/test_elastic_scale.py",
+          "elapsed": 372
+        },
+        {
+          "file": "test/registered/e2e/speculative/test_multi_layer_eagle_reject_sampling_deterministic.py",
+          "elapsed": 298
+        },
+        {
+          "file": "test/registered/rl/test_return_indexer_topk.py",
+          "elapsed": 256
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_dcp_topk_merge.py",
+          "elapsed": 91
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_tp_qknorm.py",
+          "elapsed": 84
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_shard_q_exchange.py",
+          "elapsed": 49
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_glm53_kda_fp8_projection.py",
+          "elapsed": 22
+        }
+      ]
+    },
+    {
+      "job_id": 157591307616,
+      "name": "call-pr-test-extra / extra-b-test-2-gpu-gb300 / extra-b-test-2-gpu-gb300 (0)",
+      "suite": "extra-b-test-2-gpu-gb300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:40:01Z",
+      "labels": [
+        "2-gpu-gb300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v41_flash_gb300_dp2ep2.py",
+          "elapsed": 605
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v41_flash_gb300_encoder_bcg.py",
+          "elapsed": 589
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v41_flash_gb300_trtllm_bounded_bcg.py",
+          "elapsed": 527
+        },
+        {
+          "file": "test/registered/e2e/models/test_inkling2_mini.py",
+          "elapsed": 178
+        }
+      ]
+    },
+    {
+      "job_id": 157591307679,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-h100 / extra-b-test-4-gpu-h100 (0)",
+      "suite": "extra-b-test-4-gpu-h100",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:36:01Z",
+      "labels": [
+        "4-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_dsv4.py",
+          "elapsed": 841
+        },
+        {
+          "file": "test/registered/ep/test_deepep_small_extra.py",
+          "elapsed": 260
+        },
+        {
+          "file": "test/registered/ep/test_routed_experts_dp_readback.py",
+          "elapsed": 149
+        },
+        {
+          "file": "test/registered/radix_cache/test_int8_mamba_checkpoint_e2e.py",
+          "elapsed": 129
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_runtime_attach.py",
+          "elapsed": 104
+        },
+        {
+          "file": "test/registered/spec/eagle/test_dp_spec_prefill_coordination_mixed.py",
+          "elapsed": 88
+        },
+        {
+          "file": "test/registered/rl/test_multi_instance_release_memory_occupation.py",
+          "elapsed": 61
+        }
+      ]
+    },
+    {
+      "job_id": 157591307703,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-h100 / extra-b-test-4-gpu-h100 (2)",
+      "suite": "extra-b-test-4-gpu-h100",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:39:29Z",
+      "labels": [
+        "4-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/pp/test_pp_spec.py",
+          "elapsed": 376
+        },
+        {
+          "file": "test/registered/rl/test_return_routed_experts.py",
+          "elapsed": 331
+        },
+        {
+          "file": "test/registered/pp/test_pp_parallel_compat.py",
+          "elapsed": 312
+        },
+        {
+          "file": "test/registered/rl/test_return_routed_experts_pp.py",
+          "elapsed": 244
+        },
+        {
+          "file": "test/registered/hicache/test_page_unified_storage.py",
+          "elapsed": 192
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_prefill_complete_parallel_prefill.py",
+          "elapsed": 137
+        },
+        {
+          "file": "test/registered/e2e/dp_attn/test_dp_attention_local_control_broadcast.py",
+          "elapsed": 92
+        },
+        {
+          "file": "test/registered/spec/eagle/test_eagle_dp_attention.py",
+          "elapsed": 89
+        },
+        {
+          "file": "test/registered/spec/dspark/test_dspark_dp_spec_prefill_coordination.py",
+          "elapsed": 67
+        }
+      ]
+    },
+    {
+      "job_id": 157591307724,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-gb300 / extra-b-test-4-gpu-gb300 (0)",
+      "suite": "extra-b-test-4-gpu-gb300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:27:08Z",
+      "labels": [
+        "4-gpu-gb300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_dsa_glm52_pd_kv_shard_hicache.py",
+          "elapsed": 873
+        },
+        {
+          "file": "test/registered/e2e/models/test_inkling2_small_gb300.py",
+          "elapsed": 244
+        },
+        {
+          "file": "test/registered/unit/models/test_inkling2_eagle.py",
+          "elapsed": 12
+        }
+      ]
+    },
+    {
+      "job_id": 157591307760,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-h100 / extra-b-test-4-gpu-h100 (3)",
+      "suite": "extra-b-test-4-gpu-h100",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:37:31Z",
+      "labels": [
+        "4-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/hicache/test_qwen35_hicache.py",
+          "elapsed": 389
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_disaggregation_swa_different_tp.py",
+          "elapsed": 279
+        },
+        {
+          "file": "test/registered/pp/test_pp_single_node_extra.py",
+          "elapsed": 280
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_inkling.py",
+          "elapsed": 209
+        },
+        {
+          "file": "test/registered/hicache/test_pp_with_hicache.py",
+          "elapsed": 170
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_kv_checksum.py",
+          "elapsed": 146
+        },
+        {
+          "file": "test/registered/attention/test_qwen35_deterministic.py",
+          "elapsed": 111
+        },
+        {
+          "file": "test/registered/spec/eagle/test_dp_spec_prefill_coordination.py",
+          "elapsed": 78
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kimi_linear.py",
+          "elapsed": 60
+        }
+      ]
+    },
+    {
+      "job_id": 157591307787,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-h100 / extra-b-test-4-gpu-h100 (1)",
+      "suite": "extra-b-test-4-gpu-h100",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:38:56Z",
+      "labels": [
+        "4-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_mamba.py",
+          "elapsed": 673
+        },
+        {
+          "file": "test/registered/ep/test_deepep_small.py",
+          "elapsed": 319
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_cp.py",
+          "elapsed": 219
+        },
+        {
+          "file": "test/registered/disaggregation/test_epd_disaggregation.py",
+          "elapsed": 197
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/linker/test_unified_cache_linker_kl_dsv4.py",
+          "elapsed": 145
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_disaggregation_pp_prefill_aborts.py",
+          "elapsed": 116
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_decode_radix_linker.py",
+          "elapsed": 87
+        },
+        {
+          "file": "test/registered/chunked_prefill/test_scripted_core_4gpu.py",
+          "elapsed": 53
+        }
+      ]
+    },
+    {
+      "job_id": 157591307805,
+      "name": "call-pr-test-extra / extra-a-test-2-gpu-large / extra-a-test-2-gpu-large (1)",
+      "suite": "extra-a-test-2-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:11:47Z",
+      "completed_at": "2026-12-22T11:44:57Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_eagle.py",
+          "elapsed": 199
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_optimistic_prefill.py",
+          "elapsed": 464
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_disaggregation_unified_memory_swa.py",
+          "elapsed": 297
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_storage_runtime_attach_detach.py",
+          "elapsed": 235
+        },
+        {
+          "file": "test/registered/scheduler/test_load_snapshot_server.py",
+          "elapsed": 197
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pd_perturb.py",
+          "elapsed": 147
+        },
+        {
+          "file": "test/registered/spec/test_constrained_decoding_spec_reasoning.py",
+          "elapsed": 102
+        },
+        {
+          "file": "test/registered/rl/test_update_weights_from_distributed.py",
+          "elapsed": 86
+        },
+        {
+          "file": "test/registered/mock_model/test_e2e_tp.py",
+          "elapsed": 89
+        },
+        {
+          "file": "test/registered/dp_attn/test_dp_attention_deepseek_v3.py",
+          "elapsed": 88
+        }
+      ]
+    },
+    {
+      "job_id": 157591307823,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-b300 / extra-b-test-8-gpu-b300 (1)",
+      "suite": "extra-b-test-8-gpu-b300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:23:18Z",
+      "completed_at": "2026-12-22T12:08:37Z",
+      "labels": [
+        "8-gpu-b300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_kimi_k31_b300.py",
+          "elapsed": 1773
+        }
+      ]
+    },
+    {
+      "job_id": 157591307826,
+      "name": "call-pr-test-extra / extra-a-test-2-gpu-large / extra-a-test-2-gpu-large (2)",
+      "suite": "extra-a-test-2-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:11:40Z",
+      "completed_at": "2026-12-22T11:44:18Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/spec/dspine/test_dspine_tp2.py",
+          "elapsed": 74
+        },
+        {
+          "file": "test/registered/e2e/hicache/test_hicache_unified_memory.py",
+          "elapsed": 372
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_storage_mooncake_backend.py",
+          "elapsed": 325
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_storage_mooncake_unified_cross_tp.py",
+          "elapsed": 261
+        },
+        {
+          "file": "test/registered/sampling/test_sampling_mask.py",
+          "elapsed": 204
+        },
+        {
+          "file": "test/registered/dp_attn/test_dp_attention_bcg_kl.py",
+          "elapsed": 161
+        },
+        {
+          "file": "test/registered/mock_model/test_e2e_pd.py",
+          "elapsed": 158
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_disaggregation_unified_memory_tri.py",
+          "elapsed": 103
+        },
+        {
+          "file": "test/registered/e2e/cp/test_flashinfer_prefill_cp.py",
+          "elapsed": 100
+        },
+        {
+          "file": "test/registered/moe/test_moe_ep_extra.py",
+          "elapsed": 92
+        }
+      ]
+    },
+    {
+      "job_id": 157591307839,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-b300 / extra-b-test-8-gpu-b300 (4)",
+      "suite": "extra-b-test-8-gpu-b300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:23:17Z",
+      "labels": [
+        "8-gpu-b300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_dcp_fused_topk.py",
+          "elapsed": 50
+        }
+      ]
+    },
+    {
+      "job_id": 157591307859,
+      "name": "call-pr-test-extra / extra-a-test-2-gpu-large / extra-a-test-2-gpu-large (3)",
+      "suite": "extra-a-test-2-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:12:54Z",
+      "completed_at": "2026-12-22T11:53:31Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/hicache/test_hicache_storage_file_backend.py",
+          "elapsed": 520
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_decode_offload.py",
+          "elapsed": 564
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pp_perturb.py",
+          "elapsed": 345
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_storage_3fs_backend.py",
+          "elapsed": 228
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_unified_memory.py",
+          "elapsed": 188
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_page_interleave_gather_multi_gpu_eagle.py",
+          "elapsed": 41
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_prefill_complete_allocation.py",
+          "elapsed": 208
+        },
+        {
+          "file": "test/registered/model_loading/test_load_weights_from_remote_instance.py",
+          "elapsed": 112
+        },
+        {
+          "file": "test/registered/moe/test_moe_ep.py",
+          "elapsed": 87
+        },
+        {
+          "file": "test/registered/mock_model/test_e2e_pp.py",
+          "elapsed": 58
+        }
+      ]
+    },
+    {
+      "job_id": 157591307874,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-b300 / extra-b-test-8-gpu-b300 (3)",
+      "suite": "extra-b-test-8-gpu-b300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T12:08:38Z",
+      "completed_at": "2026-12-22T12:38:43Z",
+      "labels": [
+        "8-gpu-b300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/disaggregation/test_glm53_cp_bcg_dflash.py",
+          "elapsed": 876
+        }
+      ]
+    },
+    {
+      "job_id": 157591307929,
+      "name": "call-pr-test-extra / extra-a-test-2-gpu-large / extra-a-test-2-gpu-large (0)",
+      "suite": "extra-a-test-2-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:12:56Z",
+      "completed_at": "2026-12-22T11:51:53Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/model_loading/test_weight_cache_daemon.py",
+          "elapsed": 866
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_full.py",
+          "elapsed": 349
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_swa.py",
+          "elapsed": 251
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pp_baseline.py",
+          "elapsed": 227
+        },
+        {
+          "file": "test/registered/e2e/speculative/test_eagle_reject_sampling_deterministic.py",
+          "elapsed": 63
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pd_baseline.py",
+          "elapsed": 134
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_spec_mooncake_storage.py",
+          "elapsed": 145
+        },
+        {
+          "file": "test/registered/cuda_graph/breakable/test_bcg_with_speculative_decoding.py",
+          "elapsed": 89
+        },
+        {
+          "file": "test/registered/spec/eagle/test_eagle_reject_sampling.py",
+          "elapsed": 69
+        },
+        {
+          "file": "test/registered/mock_model/test_e2e_cp.py",
+          "elapsed": 47
+        }
+      ]
+    },
+    {
+      "job_id": 157591307960,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (1)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:30:18Z",
+      "completed_at": "2026-12-22T12:07:13Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/moe/test_paged_experts.py",
+          "elapsed": 1097
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_stress.py",
+          "elapsed": 377
+        },
+        {
+          "file": "test/registered/radix_cache/test_mamba2_extra_buffer_kl.py",
+          "elapsed": 124
+        },
+        {
+          "file": "test/registered/e2e/quantization/test_kv_cache_recall_long_context.py",
+          "elapsed": 208
+        },
+        {
+          "file": "test/registered/e2e/models/test_inkling_unified.py",
+          "elapsed": 202
+        },
+        {
+          "file": "test/registered/rl/test_update_weights_from_tensor_spec.py",
+          "elapsed": 87
+        }
+      ]
+    },
+    {
+      "job_id": 157591307962,
+      "name": "call-pr-test-extra / extra-b-test-8-gpu-b300 / extra-b-test-8-gpu-b300 (0)",
+      "suite": "extra-b-test-8-gpu-b300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:31:29Z",
+      "completed_at": "2026-12-22T12:05:48Z",
+      "labels": [
+        "8-gpu-b300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_kimi_k31_low_latency_b300.py",
+          "elapsed": 1187
+        }
+      ]
+    },
+    {
+      "job_id": 157591308002,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (3)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:23:03Z",
+      "completed_at": "2026-12-22T11:53:40Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/vlm/test_vision_openai_server_a.py",
+          "elapsed": 291
+        },
+        {
+          "file": "test/registered/attention/test_hybrid_attn_backend.py",
+          "elapsed": 509
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_fa3.py",
+          "elapsed": 348
+        },
+        {
+          "file": "test/registered/radix_cache/test_swa_radix_cache_kl.py",
+          "elapsed": 149
+        },
+        {
+          "file": "test/registered/e2e/models/test_inkling.py",
+          "elapsed": 173
+        },
+        {
+          "file": "test/registered/dllm/test_dllm_fdfo_joint_threshold.py",
+          "elapsed": 196
+        },
+        {
+          "file": "test/registered/spec/test_prefill_draft_extend_split_kv.py",
+          "elapsed": 65
+        }
+      ]
+    },
+    {
+      "job_id": 157591308011,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-small / extra-a-test-1-gpu-small (1)",
+      "suite": "extra-a-test-1-gpu-small",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:42:20Z",
+      "completed_at": "2026-12-22T12:18:29Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/vlm/test_vision_openai_server_small.py",
+          "elapsed": 420
+        },
+        {
+          "file": "test/registered/chunked_prefill/test_scripted_swa_1gpu.py",
+          "elapsed": 321
+        },
+        {
+          "file": "test/registered/vlm/test_vlm_input_format_small.py",
+          "elapsed": 172
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_perturb_real_kv_unused_cache.py",
+          "elapsed": 206
+        },
+        {
+          "file": "test/registered/openai_server/features/test_openai_server_hidden_states.py",
+          "elapsed": 113
+        },
+        {
+          "file": "test/registered/e2e/openai_server/test_watermark.py",
+          "elapsed": 147
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_parity.py",
+          "elapsed": 136
+        },
+        {
+          "file": "test/registered/prefill_only/test_pooled_hidden_states.py",
+          "elapsed": 119
+        },
+        {
+          "file": "test/registered/prefill_only/test_score_engine.py",
+          "elapsed": 109
+        },
+        {
+          "file": "test/registered/mock_model/test_e2e_spec_eagle.py",
+          "elapsed": 95
+        },
+        {
+          "file": "test/registered/openai_server/features/test_openai_server_hidden_states_eagle.py",
+          "elapsed": 70
+        },
+        {
+          "file": "test/registered/prefill_only/test_nemotron3_embedding.py",
+          "elapsed": 49
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_cache_linker_eagle.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_transfer_ordering.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_conv_compaction.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_radix_walker.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_buffer_alloc.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_pool_patcher_utils.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/mock_model/test_self_unit_canary_mock_wiring.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_write_back_ordering.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_sweep_plan_builder.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/spec/test_eagle_seeded_coins.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_canary_info_hand.py",
+          "elapsed": 4
+        }
+      ]
+    },
+    {
+      "job_id": 157591308038,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-small / extra-a-test-1-gpu-small (3)",
+      "suite": "extra-a-test-1-gpu-small",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:45:22Z",
+      "completed_at": "2026-12-22T12:24:46Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/spec/dflash/test_dflash.py",
+          "elapsed": 454
+        },
+        {
+          "file": "test/registered/vlm/test_vision_chunked_prefill.py",
+          "elapsed": 170
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_topk_page.py",
+          "elapsed": 280
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_canary_info.py",
+          "elapsed": 225
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_perturb_real_kv_used.py",
+          "elapsed": 174
+        },
+        {
+          "file": "test/registered/prefill_only/test_multi_item_scoring.py",
+          "elapsed": 145
+        },
+        {
+          "file": "test/registered/spec/test_frozen_kv_mtp.py",
+          "elapsed": 147
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_baseline.py",
+          "elapsed": 121
+        },
+        {
+          "file": "test/registered/chunked_prefill/test_scripted_core_1gpu.py",
+          "elapsed": 112
+        },
+        {
+          "file": "test/registered/attention/test_unified_memory_deterministic.py",
+          "elapsed": 95
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pr_25015.py",
+          "elapsed": 107
+        },
+        {
+          "file": "test/registered/asr/test_serving_transcription_whisper.py",
+          "elapsed": 61
+        },
+        {
+          "file": "test/registered/input_embedding/test_input_embeds_chunked.py",
+          "elapsed": 57
+        },
+        {
+          "file": "test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_core_eagle.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/e2e/pp/test_pp_spec_embed_scan_eagle.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_row_state_reset.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_runner_health.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_endpoint.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_req_to_expected_token_ids_manager.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/mock_model/test_self_unit_install.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_mamba_compaction.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_token_oracle.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/spec/test_resolve_swa_kv_pool_eagle.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_fused_op_gpu_parity.py",
+          "elapsed": 7
+        }
+      ]
+    },
+    {
+      "job_id": 157591308039,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-b200 / extra-b-test-4-gpu-b200 (1)",
+      "suite": "extra-b-test-4-gpu-b200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:39:15Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_inkling_small_nvfp4.py",
+          "elapsed": 873
+        },
+        {
+          "file": "test/registered/e2e/models/test_glm53_flash_b200.py",
+          "elapsed": 281
+        },
+        {
+          "file": "test/registered/cuda_graph/full_prefill/test_full_cuda_graph_prefill.py",
+          "elapsed": 320
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v4_flash_fp4_megamoe_b200.py",
+          "elapsed": 319
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_page_sharded_dsa_attention.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/unit/models/test_nemotron_shortcut_gdp_kernels.py",
+          "elapsed": 21
+        },
+        {
+          "file": "test/registered/attention/test_gdn_prefill_strided_pool.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/unit/models/test_nemotron_shortcut_sdsa_kernels.py",
+          "elapsed": 12
+        }
+      ]
+    },
+    {
+      "job_id": 157591308061,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (2)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:23:06Z",
+      "completed_at": "2026-12-22T11:55:29Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_hybrid_bitexact.py",
+          "elapsed": 859
+        },
+        {
+          "file": "test/registered/page_major/test_page_major_gpt_oss.py",
+          "elapsed": 223
+        },
+        {
+          "file": "test/registered/spec/test_spec_standalone_extra.py",
+          "elapsed": 261
+        },
+        {
+          "file": "test/registered/spec/uno/test_uno.py",
+          "elapsed": 186
+        },
+        {
+          "file": "test/registered/e2e/lora/test_lora_moe_prefill_cuda_graph.py",
+          "elapsed": 172
+        },
+        {
+          "file": "test/registered/e2e/moe/test_paged_experts_gpt_oss.py",
+          "elapsed": 126
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_unified_window_lengths.py",
+          "elapsed": 16
+        }
+      ]
+    },
+    {
+      "job_id": 157591308063,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-b200 / extra-b-test-4-gpu-b200 (2)",
+      "suite": "extra-b-test-4-gpu-b200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:04Z",
+      "completed_at": "2026-12-22T11:34:30Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_qwen35_fp4_mtp.py",
+          "elapsed": 357
+        },
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_inkling_mxfp8.py",
+          "elapsed": 647
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_dcp.py",
+          "elapsed": 288
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_page_interleave_gather_multi_gpu.py",
+          "elapsed": 204
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_attn_tp_push_comm_exchange.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/attention/unittests/gdn/test_flashinfer_cp_prewarm.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/moe/test_flashinfer_fp8_routed.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/moe/test_cutedsl_moe.py",
+          "elapsed": 18
+        }
+      ]
+    },
+    {
+      "job_id": 157591308064,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-b200 / extra-b-test-4-gpu-b200 (0)",
+      "suite": "extra-b-test-4-gpu-b200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:32:51Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/cp/test_deepseek_v4_flash_fp4_b200_cp.py",
+          "elapsed": 635
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v4_flash_fp4_b200.py",
+          "elapsed": 365
+        },
+        {
+          "file": "test/registered/e2e/disaggregation/test_disaggregation_kv_cache_sharding.py",
+          "elapsed": 282
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_page_interleave_gather_multi_gpu_eagle.py",
+          "elapsed": 63
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_fused_all_reduce_push.py",
+          "elapsed": 125
+        }
+      ]
+    },
+    {
+      "job_id": 157591308066,
+      "name": "call-pr-test-extra / extra-b-test-4-gpu-b200 / extra-b-test-4-gpu-b200 (3)",
+      "suite": "extra-b-test-4-gpu-b200",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:07:03Z",
+      "completed_at": "2026-12-22T11:36:55Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_qwen4_exp_models.py",
+          "elapsed": 620
+        },
+        {
+          "file": "test/registered/radix_cache/unified_radix_tree/test_unified_radix_cache_kl_glm53_bcg.py",
+          "elapsed": 393
+        },
+        {
+          "file": "test/registered/attention/test_flash_attention_4.py",
+          "elapsed": 340
+        },
+        {
+          "file": "test/registered/e2e/models/test_kimi_linear_unified_memory_dcp_blackwell.py",
+          "elapsed": 187
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v4_flash_fp4_b200_trtllm.py",
+          "elapsed": 159
+        },
+        {
+          "file": "test/registered/unit/models/test_nemotron_shortcut_mxfp8_moe.py",
+          "elapsed": 15
+        }
+      ]
+    },
+    {
+      "job_id": 157591308067,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (5)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:38:54Z",
+      "completed_at": "2026-12-22T12:01:26Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/cuda_graph/persistence/test_cuda_graph_persistence.py",
+          "elapsed": 367
+        },
+        {
+          "file": "test/registered/e2e/cuda_graph/persistence/test_cuda_graph_persistence_eagle.py",
+          "elapsed": 252
+        },
+        {
+          "file": "test/registered/vlm/test_vlm_input_format.py",
+          "elapsed": 100
+        },
+        {
+          "file": "test/registered/sessions/test_session_control.py",
+          "elapsed": 171
+        },
+        {
+          "file": "test/registered/moe/test_torch_compile_moe.py",
+          "elapsed": 164
+        },
+        {
+          "file": "test/registered/spec/dspark/test_dspark_int8_markov_walk.py",
+          "elapsed": 128
+        },
+        {
+          "file": "test/registered/vlm/test_unlimited_ocr_server.py",
+          "elapsed": 74
+        }
+      ]
+    },
+    {
+      "job_id": 157591308106,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (0)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:35:20Z",
+      "completed_at": "2026-12-22T11:47:59Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_wna16_marlin.py",
+          "elapsed": 24
+        },
+        {
+          "file": "test/registered/attention/test_deterministic.py",
+          "elapsed": 284
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_wna16_marlin_mxfp8.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/e2e/models/test_generation_models.py",
+          "elapsed": 183
+        },
+        {
+          "file": "test/registered/e2e/quantization/test_gptqmodel_dynamic.py",
+          "elapsed": 72
+        },
+        {
+          "file": "test/registered/dllm/test_nemotron_labs_diffusion_ar.py",
+          "elapsed": 83
+        }
+      ]
+    },
+    {
+      "job_id": 157591308108,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-small / extra-a-test-1-gpu-small (0)",
+      "suite": "extra-a-test-1-gpu-small",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:42:47Z",
+      "completed_at": "2026-12-22T12:25:42Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_topk.py",
+          "elapsed": 825
+        },
+        {
+          "file": "test/registered/scheduler/test_scripted_swa_retire_after_prefill.py",
+          "elapsed": 265
+        },
+        {
+          "file": "test/registered/spec/test_spec_ngram_extra.py",
+          "elapsed": 244
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_triton.py",
+          "elapsed": 167
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_perturb_req_to_token.py",
+          "elapsed": 167
+        },
+        {
+          "file": "test/registered/spec/eagle/test_eagle_constrained_decoding.py",
+          "elapsed": 143
+        },
+        {
+          "file": "test/registered/tokenizer/test_skip_tokenizer_init.py",
+          "elapsed": 123
+        },
+        {
+          "file": "test/registered/openai_server/basic/test_http2_server.py",
+          "elapsed": 120
+        },
+        {
+          "file": "test/registered/sampling/test_pytorch_sampling_backend.py",
+          "elapsed": 108
+        },
+        {
+          "file": "test/registered/attention/test_gemma4_unified_swa_virtual_ids.py",
+          "elapsed": 80
+        },
+        {
+          "file": "test/registered/vlm/test_nemotron_parse_server.py",
+          "elapsed": 56
+        },
+        {
+          "file": "test/registered/e2e/gdn/test_qwen35_gdn_multi_item_scoring.py",
+          "elapsed": 45
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_pricing_property.py",
+          "elapsed": 24
+        },
+        {
+          "file": "test/registered/unit/mem_cache/unified_radix_cache/test_unified_radix_cache_storage_eagle.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/unit/spec/test_verify_custom_logit_processor_eagle.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_runner_swa_divergence.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_future_tensor.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_runner_per_forward.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/mock_model/test_self_unit_oracle.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_window_sub_pools.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/mock_model/test_self_unit_oracle_torch_vs_ref.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/spec/test_verify_target_probs_eagle.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_cuda_graph_lifetime_tracer.py",
+          "elapsed": 7
+        }
+      ]
+    },
+    {
+      "job_id": 157591308129,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-large / extra-a-test-1-gpu-large (4)",
+      "suite": "extra-a-test-1-gpu-large",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:37:11Z",
+      "completed_at": "2026-12-22T12:11:16Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/hicache/test_hicache_variants.py",
+          "elapsed": 730
+        },
+        {
+          "file": "test/registered/e2e/speculative/test_dflash_lilicorr_gguf.py",
+          "elapsed": 341
+        },
+        {
+          "file": "test/registered/page_major/test_page_major_qwen_hybrid.py",
+          "elapsed": 306
+        },
+        {
+          "file": "test/registered/spec/test_spec_mixed_chunk_eagle.py",
+          "elapsed": 116
+        },
+        {
+          "file": "test/registered/hicache/test_hicache_spec_file_storage.py",
+          "elapsed": 211
+        },
+        {
+          "file": "test/registered/dllm/test_dllm_batching_fdfo.py",
+          "elapsed": 152
+        },
+        {
+          "file": "test/registered/e2e/models/test_nemotron35_rerank.py",
+          "elapsed": 98
+        }
+      ]
+    },
+    {
+      "job_id": 157591308246,
+      "name": "call-pr-test-extra / extra-a-test-1-gpu-small / extra-a-test-1-gpu-small (2)",
+      "suite": "extra-a-test-1-gpu-small",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:45:46Z",
+      "completed_at": "2026-12-22T12:29:12Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/sessions/test_streaming_session_extra.py",
+          "elapsed": 506
+        },
+        {
+          "file": "test/registered/sessions/test_streaming_session_swa.py",
+          "elapsed": 306
+        },
+        {
+          "file": "test/registered/observability/test_tracing.py",
+          "elapsed": 305
+        },
+        {
+          "file": "test/registered/spec/eagle/test_spec_eagle_page.py",
+          "elapsed": 185
+        },
+        {
+          "file": "test/registered/radix_cache/test_mamba_cache_kl.py",
+          "elapsed": 195
+        },
+        {
+          "file": "test/registered/model_loading/test_weight_cache_daemon.py",
+          "elapsed": 149
+        },
+        {
+          "file": "test/registered/scheduler/test_priority_scheduling.py",
+          "elapsed": 131
+        },
+        {
+          "file": "test/registered/sessions/test_streaming_session_swa_extra.py",
+          "elapsed": 124
+        },
+        {
+          "file": "test/registered/profiling/test_start_profile.py",
+          "elapsed": 112
+        },
+        {
+          "file": "test/registered/e2e/scoring/test_setwise_scoring.py",
+          "elapsed": 104
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_e2e_pr_26329.py",
+          "elapsed": 109
+        },
+        {
+          "file": "test/registered/e2e/entrypoints/test_engine_multi_tokenizer.py",
+          "elapsed": 59
+        },
+        {
+          "file": "test/registered/observability/test_priority_metrics.py",
+          "elapsed": 57
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_chain_realize.py",
+          "elapsed": 32
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_rust_tree_core_integration_eagle.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_pool_patcher.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/unit/spec/test_eagle_post_verify_graphs.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_plan_input.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kv_canary/test_self_unit_violation.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_flashattention_translated_draft_extend_staging.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/spec/test_fast_prefill_plan.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner_utils/test_graph_pool_borrow_eagle.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_canary_info_fuzz.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_step_span_seq_lens.py",
+          "elapsed": 9
+        }
+      ]
+    },
+    {
+      "job_id": 157591400755,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-1-gpu / diffusion-1-gpu-h100 (1)",
+      "suite": "multimodal-gen-test-1-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T12:24:31Z",
+      "completed_at": "2026-12-22T13:04:38Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu.py",
+          "elapsed": 2245
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 21
+        }
+      ]
+    },
+    {
+      "job_id": 157591400806,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-2-gpu / diffusion-2-gpu-h100 (3)",
+      "suite": "multimodal-gen-test-2-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:17:09Z",
+      "completed_at": "2026-12-22T11:42:00Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_2_gpu.py",
+          "elapsed": 1381
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_ipc_a2a_jit_recovery.py",
+          "elapsed": 11
+        }
+      ]
+    },
+    {
+      "job_id": 157591400807,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-1-gpu / diffusion-1-gpu-h100 (2)",
+      "suite": "multimodal-gen-test-1-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T13:29:19Z",
+      "completed_at": "2026-12-22T14:07:50Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu.py",
+          "elapsed": 2193
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 17
+        }
+      ]
+    },
+    {
+      "job_id": 157591400809,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-1-gpu / diffusion-1-gpu-h100 (0)",
+      "suite": "multimodal-gen-test-1-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:17:09Z",
+      "completed_at": "2026-12-22T11:51:59Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu.py",
+          "elapsed": 1762
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 175
+        }
+      ]
+    },
+    {
+      "job_id": 157591400812,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-2-gpu / diffusion-2-gpu-h100 (2)",
+      "suite": "multimodal-gen-test-2-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:16:31Z",
+      "completed_at": "2026-12-22T11:38:26Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_ipc_a2a_jit_recovery.py",
+          "elapsed": 21
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_2_gpu.py",
+          "elapsed": 1196
+        }
+      ]
+    },
+    {
+      "job_id": 157591400813,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-1-gpu / diffusion-1-gpu-h100 (3)",
+      "suite": "multimodal-gen-test-1-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T14:30:26Z",
+      "completed_at": "2026-12-22T15:08:21Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_1_gpu.py",
+          "elapsed": 2137
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 18
+        }
+      ]
+    },
+    {
+      "job_id": 157591400827,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-2-gpu / diffusion-2-gpu-h100 (0)",
+      "suite": "multimodal-gen-test-2-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:16:39Z",
+      "completed_at": "2026-12-22T11:47:43Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_2_gpu.py",
+          "elapsed": 1458
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 278
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_ipc_a2a_jit_recovery.py",
+          "elapsed": 27
+        }
+      ]
+    },
+    {
+      "job_id": 157591400921,
+      "name": "call-multimodal-gen-tests / multimodal-gen-test-2-gpu / diffusion-2-gpu-h100 (1)",
+      "suite": "multimodal-gen-test-2-gpu",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:17:10Z",
+      "completed_at": "2026-12-22T11:43:12Z",
+      "labels": [
+        "2-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/diffusion/test_ipc_a2a_jit_recovery.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_async_video_serving.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/e2e/diffusion/test_diffusion_2_gpu.py",
+          "elapsed": 1435
+        }
+      ]
+    },
+    {
+      "job_id": 157591436015,
+      "name": "base-c-test-4-gpu-gb300 / base-c-test-4-gpu-gb300 (0)",
+      "suite": "base-c-test-4-gpu-gb300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:27:09Z",
+      "completed_at": "2026-12-22T11:31:51Z",
+      "labels": [
+        "4-gpu-gb300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/disaggregation/test_disaggregation_aarch64.py",
+          "elapsed": 112
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/models/test_inkling2_attention_kernels.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_cuda_vmm_transport.py",
+          "elapsed": 30
+        },
+        {
+          "file": "test/registered/unit/models/test_inkling2_moe_kernels.py",
+          "elapsed": 20
+        },
+        {
+          "file": "test/registered/unit/models/test_inkling2.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/utils/test_numa_utils.py",
+          "elapsed": 4
+        }
+      ]
+    },
+    {
+      "job_id": 157591436098,
+      "name": "base-c-test-2-gpu-gb300 / base-c-test-2-gpu-gb300 (0)",
+      "suite": "base-c-test-2-gpu-gb300",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:09:57Z",
+      "completed_at": "2026-12-22T11:25:15Z",
+      "labels": [
+        "2-gpu-gb300"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v41_flash_gb300_tp2ep2_mmmu_pro.py",
+          "elapsed": 585
+        },
+        {
+          "file": "test/registered/e2e/models/test_deepseek_v41_flash_gb300_tp2ep2_gsm8k.py",
+          "elapsed": 241
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mhc_post_combine_norm_sm103.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mhc_mix_sinkhorn_sm103.py",
+          "elapsed": 4
+        }
+      ]
+    },
+    {
+      "job_id": 157591437582,
+      "name": "call-jit-kernel-tests / jit-kernel-unit-test-4-gpu-b200",
+      "suite": "call-jit-kernel-tests",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:11:01Z",
+      "completed_at": "2026-12-22T11:44:14Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/attention/test_kda_prefill_flashinfer.py",
+          "elapsed": 24
+        },
+        {
+          "file": "test/registered/attention/test_kda_prefill_cutedsl.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/attention/test_gdn_prefill_cutedsl.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/attention/unittests/gdn/test_gdn_replayssm_tiled_commit.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/attention/unittests/gdn/test_gdn_replayssm_verify_cuda.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_fp4_indexer.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_decode_topk_page_table.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_table_qk_norm_rope.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_postmix_fp8_wo_a.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_flash_attn_sm100_bias_decode.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dense_prefill_indexer.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_q8kv8_sparse_prefill_backend.py",
+          "elapsed": 22
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_qknorm_rope.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_m31_page_row_views.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv41_topk_selector.py",
+          "elapsed": 22
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_attn_res.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv41_candidate_table_boundary.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_mtp_cutedsl_replayssm_ring.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_deep_select.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_flash_attention_4.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_wo_a_fused.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_prefill_fp4_indexer.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_decode_topk.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_prefill_topk_candidates.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_prefill.py",
+          "elapsed": 30
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_m31_msa_plan.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_track_state.py",
+          "elapsed": 29
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_prims_ts.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv41_prefill_sparse_indexer.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_sparse_fp8_attn_gemm.py",
+          "elapsed": 26
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_inkling_attn_prologue_tau.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_nemotron_decision_packing.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_prefill_graph.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_flashmla_sched_meta.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_decode_mtp.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_prefill_fp8_indexer.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_flashmla_token_pack.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_c2_prefill_ring.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_swapab_attention.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_flashmla_v41.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_index_score_reduce.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_mega_attention.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_v41_kv_store.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/qsa/test_qsa.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/qsa/test_qsa_hicache.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_cosmos3_edge_fusions.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_nvfp4_scaled_mm.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_sana_wm_temporal_k.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_indexed_scale_shift_mxfp8.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_gated_resnorm.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_partial_sum.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_vdn_linear_branch.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qknorm_rope_out_of_place.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_subtile_attention_routing.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_rope_ltx2.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_sana_wm_spatial_glu.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_indexed_modulation.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_layout.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qwen_output_bias_absorption.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_rope.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_minimax_h3_vae_output.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_vdn_delta_factors.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_vsa_block_sparse_sm100.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_qkv_epilogue.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_rmsnorm_indexed_scale_shift.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qwen_qkv_epilogue.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_fp8_norm_quant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_fp8_rowwise.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qwen_image_norm_fp8_quant.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_token_cat_fp8.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_softmax.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_softmax_sample.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_argmax.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_causal_conv1d.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_bias_gelu.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_situ_and_mul.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_swiglu_mxfp8_swizzled.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_row_compact.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_linear_bf16_quack.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_dsv3_fused_a_gemm.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_cutedsl_dual_gemm.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_minimax_fused_qkv_index_gemm.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_hc_mix.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_muse_spark_router_tf32.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_dsv4_wo_a.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_muse_spark_router_gemv_cutedsl.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_cutedsl_bf16_gemm.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_convrot_int8.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_multi_cta_verify_sampling_parity.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_corrector_rollout.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_dflash_select.py",
+          "elapsed": 62
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_fp8_provider_numerics.py",
+          "elapsed": 28
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_nvfp4_provider_numerics.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_cutedsl_blockscaled_numerics.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_cutedsl_w4a16_smoke.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_moe_runner_numerics.py",
+          "elapsed": 23
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_noncontiguous_torch_pg.py",
+          "elapsed": 28
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_muse_spark_moe_finalize_all_reduce.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_dcp_collectives.py",
+          "elapsed": 35
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_deterministic_reduce_scatter.py",
+          "elapsed": 43
+        },
+        {
+          "file": "test/registered/kernels/ops/communication/test_muse_spark_gemm_ag_norm_fp4_quant.py",
+          "elapsed": 30
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_row_scale.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_mla_output_gate.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/mm/test_resize_rgb_multi_gpu.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_per_token_group_quant.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_mxfp8_group_quant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_per_token_quant_fp8.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_nvfp4_native_kv_layout.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_fp4_indexer_quant.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_fp8_wo_a.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_mxfp8_swizzled.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_mxfp4_dequant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_compressed_tensors_fp4_numeric.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_mxfp8_kv_reserved_slot.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_unified_mxfp8.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_minimax_store_kv_index.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_minimax_m31_nvfp4.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_fused_fp8_qkv_kv_cache.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_kimi_k3_prepared_routing.py",
+          "elapsed": 62
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_fused_moe_weight_loader_stacked.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_megamoe_route_stage.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_kimi_k3_prefill_moe_autotune_key.py",
+          "elapsed": 40
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_flashinfer_batch_invariant_moe.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_minimax_m31_nvfp4_trtllm_moe.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mxfp4_prefill_moe.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_front.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mxfp8_trtllm_align.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mxfp4_decode_moe.py",
+          "elapsed": 26
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_situ_and_mul_quant.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mega_gate.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_post_reorder_deepgemm.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_minimax_quant_scatter.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_fp4_allgather_moe_reduction.py",
+          "elapsed": 43
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mxfp8_moe_prequantized_update.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mega_moe_pre_dispatch.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mhc_post_combine_norm_decode.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_muse_spark_rmsnorm_nvfp4_quant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_rmsnorm.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mxfp8_epilogue.py",
+          "elapsed": 27
+        },
+        {
+          "file": "test/registered/unit/multimodal_gen/test_flux3_swiglu_fp8.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/unit/dllm/algorithm/test_gemma4_sampling_cuda.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_mxfp4_trtllm_padding.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_humming_runner_gpu.py",
+          "elapsed": 22
+        }
+      ]
+    },
+    {
+      "job_id": 157591437632,
+      "name": "call-jit-kernel-tests / jit-kernel-unit-test-1-gpu-small (0)",
+      "suite": "call-jit-kernel-tests",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:30:12Z",
+      "completed_at": "2026-12-22T11:48:38Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_rmsnorm.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/qsa/test_qsa_indexer.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_convrot_int8.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_dflash_sparse_verify.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kpool_topk_transform_fused.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_blake3.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_paged_experts_kernels.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_beam_shared_context.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_iquest_q1_learned_sink.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qknorm_rope_out_of_place.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_quack_swiglu_gemm.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_wna16_triton.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_domino_rollout_fused.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_sparse_decode_paged_tile.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_helios_qk_rope.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_sana_wm_reverse_scan.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/embeddings/test_qwen4_ple_offload.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_gpu_tensor_blake3.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv4_q_rope_store.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_inkling_attn_prologue_tau.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_fast_launch.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_fused_fp8_qkv_kv_cache.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_qknorm.py",
+          "elapsed": 55
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_hy4_decode_kernels.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_index_score_reduce.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/qsa/test_qsa_rocm.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_c4_v2.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv41_shared_prefill_kv.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_flashinfer_fa2_attention.py",
+          "elapsed": 31
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_nemotron_decision_packing.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_vision_rope.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_model_fast_paths_sm120.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_residual_gate_fp32.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_hc_combine.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_window_unpartition_add.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_cutedsl_dsv3_fused_a_gemm.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_pi05_int8_cuda.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_plan_hand.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_write_fuzz.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_hnd_kv_writers.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_minimax_store_kv_index.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mhc_combine.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_virtual_experts_kernels.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_sconv_cache.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_inkling2_route_lowm_sm120.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_finalize_fuse_shared.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_muse_spark_routing.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_logit_bias.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_draft_sampling.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/profiling/test_diffusion_stage_profiler_sync.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/models/test_nemotron_shortcut_sdsa_hicache.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_gdn_torch_compile_pool_writes.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_dense_lora_backend.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_spec_kv_indices_grid.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner/test_flashinfer_autotune_sync.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_hy4_flash_indexpool_topk.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_cosmos3_lidar_qkv.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_joint_qkv_cat.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_routing.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_hisparse_slot_mapping.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_dense_lora_inkling_sink.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_causal_conv1d_split_output.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_jit_grouped_topk.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_round_robin_ep_balance.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_deterministic_fast_sample.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_pos_enc.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_concat_mla.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/attention/test_tree_spec_metadata.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_decode_metadata_mapping.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_triton_sparse_mla_prefill.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_ssmax.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_sana_wm_rms_weight.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_disaggregation_staging_buffer.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_fused_dispatch.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_fused_moe_gptq_awq_k_tail.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_ulysses_fp8.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_eagle_utils.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_kv_checksum.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_sconv_extend_metadata.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_append_window_to_topk.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_kpool_metadata_fusion.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_cosmos3_edge_fusions.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_minimax_h3_vae_output.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_masked_set_kv_buffer_strided.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_mamba_replay_state_indices_bounded_variants.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_row_compact.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_swa_page_free.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_block_topk_triton.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_router_softcap.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_awq_marlin_repack.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_watermark_state.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/unit/dllm/algorithm/test_gemma4_sampling_cuda.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_transform_index.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_cutlass_w4a8_inactive_routes.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_renorm.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_sink_pad_cache.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_add3.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_vidu_s3_moe.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_multimax.py",
+          "elapsed": 1
+        }
+      ]
+    },
+    {
+      "job_id": 157591437645,
+      "name": "call-jit-kernel-tests / jit-kernel-benchmark-test-1-gpu-b200",
+      "suite": "call-jit-kernel-tests",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:14:23Z",
+      "completed_at": "2026-12-22T11:17:08Z",
+      "labels": [
+        "4-gpu-b200"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/benchmark/sampling/bench_draft_sample_fused.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/benchmark/sampling/bench_softmax.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/benchmark/gemm/bench_convrot_int8.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/gemm/bench_tiny_gemm.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/kvcache/bench_fused_fp8_qkv_kv_cache.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/moe/bench_moe_finalize_fuse_shared.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/activation/bench_activation.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/benchmark/speculative/bench_multi_cta_verify_sampling.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/quantization/bench_per_token_group_quant.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/diffusion/bench_vdn_delta_factors.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/layernorm/bench_qknorm.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_minimax_decode_topk.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_qk_norm_rope.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_topk.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_dsv4_c2_decode.py",
+          "elapsed": 9
+        }
+      ]
+    },
+    {
+      "job_id": 157591437711,
+      "name": "call-jit-kernel-tests / jit-kernel-unit-test-1-gpu-small (1)",
+      "suite": "call-jit-kernel-tests",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:32:01Z",
+      "completed_at": "2026-12-22T11:49:58Z",
+      "labels": [
+        "1-gpu-5090"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/ops/attention/test_flash_attention_4_sm120.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_sam_rel_pos_attention.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_sparse_fp8_attn_gemm.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_attend.py",
+          "elapsed": 22
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_block_verification.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_beam_shared_context_variable_width.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_inkling_verify_scratch_rows.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_pi05_modelopt_fp8_cuda.py",
+          "elapsed": 60
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_deepgemm_activation_quant_fusion.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_gdn_replayssm_verify_stages.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_prefill_graph.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_topk_v1.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_muse_spark_router_gemv_cutedsl.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_moe_fp8_packet.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/layers/moe/paged_experts/test_paged_experts.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_longcat_image_norm_modulate.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_wan_norm_silu_post.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_fused_eh_norm.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsv4_trtllm_q_metadata.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_minimax_decode_topk.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_ltx25_decoder_rope.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_page_unified_host_pool.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_interleaved_rope_fp64.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_mhc_sm120.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fp4_sparse_decode.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_c128_v2.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_metadata_replay.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_fast_topk.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_inkling_checkpoint_indices.py",
+          "elapsed": 22
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_mla_window_indices.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_matrix_rope.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_qwen_qkv_epilogue.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_shape_specialization.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_sam_rel_pos_bias.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_block_matmul_large_m.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_plan_fuzz.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_verify_hand.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_hicache_hnd.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_linker_page_staging.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_grouped_gemma_rmsnorm.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/layernorm/test_muse_spark_norm_ops.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_mtp_hicache.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_interleave_rows.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_marlin_packed_topk_unpack.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_muse_spark_expert_tp_finalize.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_fp8_bytes_decode.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_domino_corrector_attention.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_reject_sampling_split.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner/test_flashinfer_managed_autotune_cache.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_align_block_size.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_flux2_strided_qknorm_rope.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_route_quant_prerequisites.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_rope.py",
+          "elapsed": 121
+        },
+        {
+          "file": "test/registered/kernels/ops/activation/test_bias_gelu.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/dsv4/test_dsv41_compact_verify.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_fused_norm_gate_strided.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_mla_scatter_concat.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_conv_bias_epilogue.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_h3_vae_fused_norm.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_nomas_qk_norm_mrope.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_dsv41_request_window_copy.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_minimax_m31_nvfp4.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/mm/test_resize_rgb.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_route_warp.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_synthid.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/unit/sampling/test_sampling_metadata_staging.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_gptq_marlin_repack.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_per_token_quant_fp8.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_indexer_q_quant_head_gate.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_suffix_attention_merge.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_vidu_s3_fused.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_hicache_strided_device_rows.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_dense_lora_mla_correction.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py",
+          "elapsed": 7
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_paged_allocator.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_gemma4_expert_activation.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_ngram_utils.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_prefix_valid_fp8_pool.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_fused_swiglu_epilogue.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/minicpm_sala/test_minicpm_compress_k.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_topk_page_table_transform.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_head_gate.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_row_sum.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_dsa_index_cache_move.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/ops/kvcache/test_pd_dcp_gather.py",
+          "elapsed": 14
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_scatter_ranges.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_deepep_v2_contig_scatter.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_mova_routed_linear.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_mxfp8_group_quant.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_dflash_domino.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_flashinfer_a2a_wide_ep.py",
+          "elapsed": 10
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_awq_dequantize.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_gemma4_fused_routing.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_multi_router.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/kv_canary/test_const_sync.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/kernels/ops/moe/test_moe_tma_cache.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/quantization/test_fp4_indexer_quant.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul.py",
+          "elapsed": 2
+        }
+      ]
+    },
+    {
+      "job_id": 157591437718,
+      "name": "base-a-test-cpu / base-a-test-cpu (5)",
+      "suite": "base-a-test-cpu",
+      "backend": "cpu",
+      "started_at": "2026-12-22T11:07:20Z",
+      "completed_at": "2026-12-22T11:17:57Z",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/unit/models/test_muse_spark_tlx_decode_moe_prepare.py",
+          "elapsed": 172
+        },
+        {
+          "file": "test/registered/unit/constrained/test_reasoner_grammar_backend.py",
+          "elapsed": 27
+        },
+        {
+          "file": "test/registered/unit/models/test_inkling2.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/unit/sampling/test_sampling_batch_info.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/bench/test_server_traffic_benchmark.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/model_loader/test_weight_cache_daemon_release.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_hunyuan_v4_vl.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_aiter_megamoe_rank_sync.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/managers/test_scheduler_health_check_signal.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_post_capture_headroom.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/observability/test_metrics_utils.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_npu_mxfp4_w4a4_linear.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_tokenizer_config_updates.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_prefill_only.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_verify_penalty_paths.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_modelslim_moe_skip.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_mamba_donated_alloc_ratio.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/model_executor/model_runner_components/test_dcp_target_verify_backend.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/server_args/test_compute_world_size.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/managers/test_data_parallel_controller.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/test_server_args_cli_metadata.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/lora/test_moe_lora_stage_dispatch.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_native_moe_routing_policy.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_pd_role_switch.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_humming_w4afp8_schemas.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_tokenizer_manager_rid_cleanup.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_storage_registration_hook.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_forward_observer.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_paddleocr_vl_vision.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/parser/test_template_manager.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_kv_events.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/entrypoints/openai/test_serving_tokenize.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/function_call/test_hunyuan_detector.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/linear/test_kda_prefill_graph_capture.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_step5_verify_plan.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_fp8_deterministic_rocm_dispatch.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_mxfp4_trtllm_autotune_key.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/test_engram_group_shards.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/lora/test_lora_inactive_batch_skip.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_decode_radix_swa_gate.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_tri_joint_reclaim.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/models/test_deepseek_v4_engram_overlap.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_nope_mha_k_cast.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/multimodal/rust/shared/test_partition_cores.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/sampling/test_synthid.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_eagle_gate_routing.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/diffusion/test_sites.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/cp/test_qsa_cp_unit.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_prefill_complete_integration.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/entrypoints/openai/test_responses_namespaces.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/test_v1_loads_aggregate.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layer_boundary/test_aux_hidden_states.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/linear/kernels/test_kda_flashinfer_prefill.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_dsa_unified_pool.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_mega_moe_deepgemm_api.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_requantize_with_max_scale.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_mm_shm_dispatch_cleanup.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_supernode_linker.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_model_runner_kv_cache_dtype.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_deepseek_nextn_mm_embed.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/models/test_kimi_k3_vision.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/models/unlimited_ocr_v2/test_document_split.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/observability/test_http_request_metrics.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/spec/test_dflash_aux_graph_runner.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_ngram_mamba_verify_update.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/test_server_args_migration.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/rotary/test_mrope_axis_map.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/batch_overlap/test_tbo_cuda_graph_num_token_device.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/configs/test_model_config_shapes.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/constrained/test_xgrammar_batched_mask.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_mooncake_deferred_kv_release.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_receiver_connection_pool.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/distributed/test_symm_workspace_finalize_order.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/elastic_ep/test_elastic_stage_plan.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/openai/test_transcription_adapters.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/function_call/test_muse_glimmer_format.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/kernels/test_fused_op_dispatch.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layer_boundary/test_residual_stream.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_kda_helion_dispatcher.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_fused_moe_native.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_compressed_tensors_w8a8_mxfp8.py",
+          "elapsed": 12
+        },
+        {
+          "file": "test/registered/unit/lora/test_eviction_policy.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_decode_rows.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_lora_update_result_merge.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_prefill_delayer_coalesce.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_scheduler_graceful_exit.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_scheduler_weight_version_tracking.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/kv/test_request_window_memory.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_external_linker_factory.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_iteration_ids.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_mooncake_ssd_offload_path.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_prefill_only_noop_kv_pool_capability.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_swa_cpu_copy_filter.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_mamba_compaction.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner_backend/test_skippable_graph_nodes.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_weight_checker_cpu.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_deepseek_v4_cp_tail_scatter.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_llama4_vision_loading.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/multimodal/rust/shared/test_wrap_encoded.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_mrope_encoder_utils.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/observability/test_roctx_profiler.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/unit/sampling/test_custom_logit_processor.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_eagle_worker_v2_topk1_fastpath.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/utils/test_foundry_adapter.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/dcp/test_dcp_packed_read.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/unit/constrained/test_json_schema_validation.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/hardware_backend/musa/attention/test_flashattention_metadata.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/managers/test_grammar_stop_speculative.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_retraction_mamba_backup.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/sampling/test_ascend_sampler.py",
+          "elapsed": 1
+        }
+      ]
+    },
+    {
+      "job_id": 157591437720,
+      "name": "base-a-test-cpu / base-a-test-cpu (1)",
+      "suite": "base-a-test-cpu",
+      "backend": "cpu",
+      "started_at": "2026-12-22T11:07:21Z",
+      "completed_at": "2026-12-22T11:16:43Z",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/unit/managers/test_vmm_error_consensus.py",
+          "elapsed": 66
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_standard_dispatcher.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_unified_transfer_bookkeeping.py",
+          "elapsed": 17
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_deepep_import_guard.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/unit/function_call/test_streaming_chunk_boundaries.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/test_checkpoint_quantization.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_dmtp_draft_backend.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_mxfp4_aiter_runner_selection.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_unified_key_scheme.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/unit/models/test_glm5_next_layernorm_sp.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_attention_graph_metadata_reuse.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_field_writes.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_fixed_free_pages.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/parser/test_muse_structured_output.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/linear/kernels/test_fla_layernorm_gated.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/managers/test_prefill_demand_agreement.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_pp_prefetch_ticket.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_glm4v_mixed_offsets.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_quark_utils.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_processor_imports.py",
+          "elapsed": 19
+        },
+        {
+          "file": "test/registered/unit/utils/test_lscpu_topology.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/npu/test_clipped_swiglu_quant.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/unit/kernel_plugins/xpu/test_xpu_monokernel.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/test_engram_host_table_pread.py",
+          "elapsed": 28
+        },
+        {
+          "file": "test/registered/unit/mem_cache/kv/test_forward_state_slots.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_swa_eviction_interval.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/unit/models/test_glm5_next_modelopt.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_qwen4_exp_short_conv_split.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_decode_bookkeeping_ownership.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/unit/elastic_ep/test_fault_poll_guard.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/test_rust_server_dp_ports.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/function_call/test_minimax_m2_detector.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_ernie55_indexer_k_range.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_deterministic_moe_config.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_fp8_moe_weight_gating.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/test_attn_tp_push_comm.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/test_joint_schema_head.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_min_free_slots_delayer.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_seaweedfs_storage.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner/test_prefill_shared_read_done.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/unit/models/test_glm_moe_gate_fp32.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_qwen4_ple_verify.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/observability/test_metrics_server.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/server_args/test_record_holds_the_raw_input.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/test_pre_publish_readers.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/bench/test_server_traffic_prompt_len.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_decode_queue_cleanup.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/dsa/test_dcp_gathered_prefill.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/test_generate_api_contract.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/function_call/test_structural_tag_excludes.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/layer_boundary/test_kimi_k3_stage_kernels.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/attention/linear/test_verify_indices_per_forward.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_triton_verify_metadata.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/quantization/test_compressed_tensors_kv_cache.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/test_logprob_fast_input.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/managers/test_vocab_boundary_finish.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_float_move_gate.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_prefill_cuda_graph_runner.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_deepseek_v4_platform_dispatch.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/models/test_nemotron_h_mtp.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_minimax_m31_processor.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/parser/test_hunyuan_reasoning.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_dflash_mla.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/spec/test_simulated_acc_len_ranks.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/attention/unittests/dsa/test_dsa_npu_indexer_query_shard.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/kernels/ops/mamba/test_ssd_combined_views_cpu.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/spec/dspark/test_ragged_verify.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/bench/test_setwise_score_inputs.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/connector/test_s3_download_path.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_fake_kv_sender.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/unit/disaggregation/test_pp_mla_kv_transfer.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/distributed/test_get_default_distributed_backend.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/dsa/test_dsa_metadata_runtime_bs.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/openai/test_responses_protocol.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/function_call/test_iquest_q1_detector.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/hardware_backend/mlx/test_mlx_remote_code_gate.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layer_boundary/test_glm5_next_dflash_capture.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/layers/attention/test_dsa_shard_q_bounds.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/layers/moe/test_deepep_fabric.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/layers/muse_spark/test_muse_spark_megamoe_symm.py",
+          "elapsed": 13
+        },
+        {
+          "file": "test/registered/unit/layers/test_kpool_planner_cpu_mirror.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/unit/managers/test_async_shm_materializer.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_kv_page_invariants.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/managers/test_output_streamer_logprobs.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/managers/test_schedule_batch_prepare_for_decode.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/managers/test_scheduler_moe_config.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/kv/test_composite_sub_pool.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_dsv4_c4_state_lifecycle.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_storage_identity.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_mha_pool_fused_kv_layout.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_physical_write_loc.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_session_unified_radix_cache.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_unified_capacity_memo.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/runner/test_prefill_cuda_graph_padding.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/model_executor/test_mrope_extend_positions.py",
+          "elapsed": 3
+        },
+        {
+          "file": "test/registered/unit/models/test_beam_token_classification.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_gpt_oss_runai_ownership.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/models/test_vision_grid_layout.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_media_input_errors.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/unit/observability/test_func_timer.py",
+          "elapsed": 11
+        },
+        {
+          "file": "test/registered/unit/parser/test_nemotron_parse_chat_template.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/spec/test_dp_spec_prefill_coordination.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/tokenizer/test_mistral_empty_assistant.py",
+          "elapsed": 0
+        },
+        {
+          "file": "test/registered/utils/test_log_utils.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/entrypoints/openai/test_serving_embedding.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/layers/test_token_id_rows_logprobs.py",
+          "elapsed": 2
+        },
+        {
+          "file": "test/registered/unit/mem_cache/test_hicache_mtp_state.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/unit/multimodal/test_preprocess_cache.py",
+          "elapsed": 1
+        },
+        {
+          "file": "test/registered/vlm/test_video_utils.py",
+          "elapsed": 1
+        }
+      ]
+    },
+    {
+      "job_id": 157591437724,
+      "name": "call-jit-kernel-tests / jit-kernel-benchmark-test-1-gpu-large",
+      "suite": "call-jit-kernel-tests",
+      "backend": "cuda",
+      "started_at": "2026-12-22T11:17:12Z",
+      "completed_at": "2026-12-22T11:23:04Z",
+      "labels": [
+        "1-gpu-h100"
+      ],
+      "timings": [
+        {
+          "file": "test/registered/kernels/benchmark/quantization/bench_per_token_group_quant_masked.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_qk_norm_rope.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_sam_rel_pos_attention.py",
+          "elapsed": 20
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_sparse_mla_q8kv8_prefill_sm90.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_minimax_decode_topk.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_unlimited_ocr_dash_decode.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_minimax_qknorm_rope.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_fp4_index_logits.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/attention/bench_dsa_triton_sparse_mla_prefill.py",
+          "elapsed": 15
+        },
+        {
+          "file": "test/registered/kernels/benchmark/elementwise/bench_window_unpartition_add.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/elementwise/bench_sam_rel_pos_bias.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/kvcache/bench_set_mla_kv_buffer.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/kvcache/bench_hisparse_spec.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/benchmark/kvcache/bench_minimax_store_kv_index.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/kvcache/bench_hicache.py",
+          "elapsed": 16
+        },
+        {
+          "file": "test/registered/kernels/benchmark/layernorm/bench_hy4_ihc_cluster.py",
+          "elapsed": 6
+        },
+        {
+          "file": "test/registered/kernels/benchmark/layernorm/bench_fused_eh_norm.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/diffusion/bench_flux2_token_cat_fp8.py",
+          "elapsed": 4
+        },
+        {
+          "file": "test/registered/kernels/benchmark/diffusion/bench_magi2_refiner_fusions.py",
+          "elapsed": 8
+        },
+        {
+          "file": "test/registered/kernels/benchmark/diffusion/bench_flux2_fp8_norm_quant.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/sampling/bench_synthid.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/moe/bench_shuffle_weighted_sum.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/moe/bench_fp8_per_token_to_per_tensor_quant.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/moe/bench_post_reorder_deepgemm.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/moe/bench_moe_route_warp.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/gemm/bench_dsv3_fused_a_gemm.py",
+          "elapsed": 9
+        },
+        {
+          "file": "test/registered/kernels/benchmark/gemm/bench_tiny_gemm.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/speculative/bench_draft_sampling.py",
+          "elapsed": 5
+        },
+        {
+          "file": "test/registered/kernels/benchmark/speculative/bench_dspark_markov_walk.py",
+          "elapsed": 18
+        },
+        {
+          "file": "test/registered/kernels/benchmark/activation/bench_deepgemm_activation_quant_fusion.py",
+          "elapsed": 6
+        }
+      ]
+    }
+  ],
+  "last_scraped_at": "2026-12-22T18:22:13Z",
+  "time_stats": {
+    "total_wall_seconds": 85554,
+    "per_stage": {
+      "base-a-test-cpu": 1199,
+      "base-c-test-2-gpu-gb300": 918,
+      "base-c-test-4-gpu-gb300": 282,
+      "call-jit-kernel-tests": 4693,
+      "extra-a-test-1-gpu-large": 10151,
+      "extra-a-test-1-gpu-small": 9714,
+      "extra-a-test-2-gpu-large": 8722,
+      "extra-b-test-2-gpu-gb300": 1978,
+      "extra-b-test-4-gpu-b200": 6917,
+      "extra-b-test-4-gpu-gb300": 1204,
+      "extra-b-test-4-gpu-h100": 7421,
+      "extra-b-test-8-gpu-b300": 7557,
+      "extra-b-test-8-gpu-h200": 6261,
+      "multimodal-gen-test-1-5090": 623,
+      "multimodal-gen-test-1-gpu": 9083,
+      "multimodal-gen-test-2-gpu": 6232,
+      "multimodal-gen-test-4-gpu-b200": 447,
+      "multimodal-gen-unit-test": 2001,
+      "multimodal-gen-unit-test-b300": 151
+    },
+    "per_runner": {
+      "1-gpu-5090": 12520,
+      "1-gpu-h100": 21587,
+      "2-gpu-gb300": 2896,
+      "2-gpu-h100": 14954,
+      "4-gpu-b200": 9522,
+      "4-gpu-gb300": 1486,
+      "4-gpu-h100": 7421,
+      "8-gpu-b300": 7708,
+      "8-gpu-h200": 6261,
+      "ubuntu-latest": 1199
+    }
+  }
+}
